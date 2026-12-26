@@ -1,0 +1,174 @@
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #123b63;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    /* font-family: 'Courier New', Courier, monospace; */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+nav a:hover {
+    color: #facc15;
+    font-size: 22px;
+    transition: 0.2s;
+}
+
+/* Hero Section */
+.hero {
+    /* background: linear-gradient(to right, #123b63, #0d9488); */
+    background-image: url("https://media.istockphoto.com/id/2187408443/photo/business-people-and-computer-with-training-in-office-to-prepare-accounting-reports-and.jpg?s=612x612&w=0&k=20&c=3GBahNkyBEdmJBWAkNaLKY7sY7CU_hPEx5klBkCRO4M=");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: rgb(17, 16, 16);
+    text-align: center;
+    padding: 80px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* opacity: 0.5; */
+}
+
+.hero h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+    
+}
+
+.hero p {
+    margin-bottom: 25px;
+    
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #d97706;
+}
+
+/* Common Sections */
+section {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #123b63;
+    margin-bottom: 20px;
+}
+
+/* Cards using Flexbox */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: rgb(248, 238, 225);
+    padding: 25px;
+    width: 250px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px #ccc;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Internship Section */
+.internship {
+    background-color: #e0f2f1;
+}
+
+/* Footer */
+footer {
+    background-color: #123b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+}
+
+
+
+
+/* Registration CSS */
+/* Registration Form */
+.registration-form {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.registration-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.registration-form input,
+.registration-form select,
+.registration-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+
+.reset-btn {
+    background: #64748b;
+    border: none;
+}
